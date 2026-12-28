@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-28
+
 ### Added
 
 - Go reimplementation of the PHP formula parser
@@ -45,4 +47,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Domain errors (`sqrt(-1)`, `ln(0)`) silently produced `NAN`/`-INF`.
 - Error messages were missing spaces and a closing parenthesis.
 
-[Unreleased]: https://github.com/breskos/gopher-ipsum/commits/main
+[Unreleased]: https://github.com/breskos/gopher-ipsum/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/breskos/gopher-ipsum/releases/tag/v1.0.0
